@@ -4,13 +4,13 @@ requires-python = ">=3.11"
 
 [[package]]
 name = "apple-fm-sdk"
-version = "0.2.2"
+version = "0.2.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "build" },
     { name = "setuptools" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a1/cb/2275d00b3bcf93501e68d8a76e7783280c65f8407f58fdab674b0677823c/apple_fm_sdk-0.2.2.tar.gz", hash = "sha256:1b5e221e5fc25a424fdeaa579588b65e80d23261c82ad6c7a7734a206b14ef89", size = 112217, upload-time = "2026-11-11T00:58:02.507Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/55/d8/910e915736df96f7f952193bcf77e1ff4a63e94409fe5ee1db35f2114382/apple_fm_sdk-0.2.3.tar.gz", hash = "sha256:c43413acc1dbd9ddfc8d93958e4ed1d28cdcaf2dddd32bf7d5d2c4f3aadb95ee", size = 113263, upload-time = "2026-12-08T01:01:55.65Z" }
 
 [[package]]
 name = "build"
@@ -308,7 +308,7 @@ fast = [
 
 [package.metadata]
 requires-dist = [
-    { name = "apple-fm-sdk", marker = "sys_platform == 'darwin' and extra == 'apple'", specifier = ">=0.2.2" },
+    { name = "apple-fm-sdk", marker = "sys_platform == 'darwin' and extra == 'apple'", specifier = ">=0.2.3" },
     { name = "fonttools", marker = "extra == 'fast'", specifier = ">=4.69.1" },
     { name = "pypdf", extras = ["crypto"], marker = "extra == 'fast'", specifier = ">=7.3.0" },
 ]
